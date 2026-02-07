@@ -1,0 +1,13 @@
+zar at tekse fenerbahçe çiftse galatasaray
+import random
+r=random.randint(a:1,b:6)
+printf(r)
+
+if r%2==0:
+   printf('galatasaray')
+else:
+   printf('fenerbahçe')
+
+
+
+SUDE ÇİRA
